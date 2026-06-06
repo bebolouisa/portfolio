@@ -107,7 +107,7 @@ section.sec {
 section.sec1{
     background-color: #28420f80;
     border-radius: 25px;
-    padding: 20px;
+    padding: 15px;
     margin: 15px;
     text-align: center;
     font-size: 1.3rem;
@@ -148,8 +148,8 @@ section.sec2{
 }
 
 .sp{
-    padding: 20px;
-    margin: 15px;
+    padding: 15px;
+    margin: 10px;
     background-color: rgba(156, 156, 68, 0.701);
     border-radius: 25px;
 
